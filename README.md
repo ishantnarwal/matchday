@@ -1,42 +1,37 @@
-Hi, I'm Ishant Narwal!
-Computer Science Engineering Student | Aspiring Software Developer
+A full-stack football fixtures, results, and league table web application built from scratch. Users can browse live match data, create an account, and save their favorite team to highlight their upcoming and past matches.
 
-Pursuing B.Tech in Computer Science Engineering.
-Currently learning Data Structures & Algorithms and Web Development.
-Interested in Software Development, AI/ML, and Problem Solving.
-Building projects that solve real-world problems.
-Football enthusiast.
+Features
+
+Fixtures: View upcoming matches complete with dates, kickoff times, and participating teams.
+
+Results: Check recent finished matches along with final scores.
+
+League Table: Track team standings ordered by points for a selected league.
+
+User Authentication: Secure sign-up, log-in, and log-out functionality using email and password (with hashed password storage).
+
+Favorite Team ("My Team"): Logged-in users can select and save their favorite team to their profile to automatically highlight their matches across the site.
+
+Responsive Design: Accessible and usable across both desktop and mobile devices.
 
 Tech Stack
 
-Languages:
-- C
-- C++
-- Python
-- JavaScript
+Frontend: [React / HTML & CSS / JavaScript]
 
-Web Development:
-- HTML
-- CSS
-- React.js
-- Node.js
-- Express.js
+Backend: [Node.js & Express / Python & Flask / Java & Spring Boot]
 
-Database & Tools:
-- MongoDB
-- Git & GitHub
-- VS Code
+Database: [PostgreSQL / MySQL / SQLite / MongoDB]
 
-My Projects
+External API: [Football Data API Provider]
 
-- URL Shortener: A web application to shorten URLs and track analytics.
-- DevConnect: A platform for connecting developers.
-- CPU Utilization Calculator: An OS-based project for analyzing CPU scheduling and utilization.
+Deployment: [Vercel / Render / Railway / AWS]
 
-Connect With Me
+Architecture & Key Engineering Practices
 
-- GitHub: [@ishantnarwal](https://github.com/ishantnarwal)
-- LinkedIn: Add your LinkedIn profile link here
+API Caching & Rate Limiting: The backend server fetches data from the external football API and caches responses for a few minutes to respect API call limits and improve load times.
 
+Environment Security: API keys, database credentials, and secrets are managed via environment variables (.env) and excluded from version control.
 
-⭐ Thanks for visiting my profile!
+Authentication Security: User passwords are never stored in plain text; they are securely hashed prior to database insertion.
+
+Git Workflow: Developed using feature branches, clean commits, and pull requests.
