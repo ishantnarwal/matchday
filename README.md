@@ -1,5 +1,9 @@
 A full-stack football fixtures, results, and league table web application built from scratch. Users can browse live match data, create an account, and save their favorite team to highlight their upcoming and past matches.
 
+A full-stack football fixtures, results, and league table web application built from scratch. Users can browse live match data, create an account, and save their favorite team to highlight their upcoming and past matches.
+
+**Matchday brings football fixtures, results, league standings, and personalized team tracking together in one place.**
+
 Features
 
 Fixtures: View upcoming matches complete with dates, kickoff times, and participating teams.
