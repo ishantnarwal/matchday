@@ -37,3 +37,29 @@ My league: Premier League
 - API key is stored in .env and must never be committed to Git.
 - Free plan has a limit of 10 requests per minute.
 - Scores may be delayed by a few minutes.
+
+
+
+
+
+## What a completed match card needs
+
+| What the card shows | Field name in the real response | Example value |
+| :------------------ | :------------------------------ | :------------ |
+| Match ID | `id` | `560695` |
+| Home team | `homeTeam.name` | Brentford FC |
+| Away team | `awayTeam.name` | Newcastle United FC |
+| Home team logo | `homeTeam.crest` | `https://crests.football-data.org/402.png` |
+| Away team logo | `awayTeam.crest` | `https://crests.football-data.org/67.png` |
+| Kickoff time | `utcDate` | `2026-12-19T12:30:00Z` |
+| Home score | `score.fullTime.home` | `1` |
+| Away score | `score.fullTime.away` | `4` |
+| Match status | `status` | FINISHED |
+| Match winner | `score.winner` | AWAY_TEAM |
+
+### Additional notes
+
+- Completed matches have actual final scores instead of `null`.
+- The `status` field is `FINISHED` for completed matches.
+- The `score.winner` field identifies the winning team or `DRAW`.
+- The API response returned 9 completed Premier League matches for 19–20 December 2026.
