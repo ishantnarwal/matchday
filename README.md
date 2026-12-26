@@ -39,3 +39,17 @@ Environment Security: API keys, database credentials, and secrets are managed vi
 Authentication Security: User passwords are never stored in plain text; they are securely hashed prior to database insertion.
 
 Git Workflow: Developed using feature branches, clean commits, and pull requests.
+
+
+
+## How to run the backend
+
+You need Java 17 or newer.
+
+1. Open a terminal in the `backend/` folder.
+2. Start the backend using:
+
+   `mvnw.cmd spring-boot:run`
+
+3. Open http://localhost:8080/health in your browser. You should see `ok`.
+
